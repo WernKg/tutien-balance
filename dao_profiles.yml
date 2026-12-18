@@ -1,0 +1,245 @@
+# Hệ số nhân vào trần chỉ số (budget.yml) cho item gắn Đạo Lộ. Sinh bởi balance_tools/dao_table.py
+fused-bonus: 1.1
+importance:
+  attack-damage: 3.0
+  max-health: 2.0
+  defense: 1.5
+  dmg%: 1.5
+  critical-strike-chance: 1.0
+  critical-strike-power: 1.0
+  damage-reduction: 0.75
+  lifesteal: 0.5
+  cooldown-reduction: 0.5
+  dodge-rating: 0.4
+  block-rating: 0.3
+  parry-rating: 0.3
+  max-mana: 0.3
+  movement-speed: 0.25
+paths:
+  kiem_dao:
+    name: Kiếm Đạo
+    fused: false
+    weapon-slot: weapon_1h
+    weapon: Kiếm
+    emphasis:
+      critical-strike-chance: 1.3
+      attack-damage: 1.08
+      parry-rating: 1.3
+    weights:
+      attack-damage: 1.031
+      max-health: 0.955
+      defense: 0.955
+      dmg%: 0.955
+      critical-strike-chance: 1.241
+      critical-strike-power: 0.955
+      damage-reduction: 0.955
+      lifesteal: 0.955
+      cooldown-reduction: 0.955
+      dodge-rating: 0.955
+      block-rating: 0.955
+      parry-rating: 1.241
+      max-mana: 0.955
+      movement-speed: 0.955
+    note: 'Kiếm tu: đòn nhanh, chí mạng đều tay.'
+  huyet_dao:
+    name: Huyết Đạo
+    fused: false
+    weapon-slot: weapon_1h
+    weapon: Huyết đao / huyết trảo
+    emphasis:
+      max-health: 1.25
+      lifesteal: 1.6
+      damage-reduction: 1.15
+    weights:
+      attack-damage: 0.936
+      max-health: 1.17
+      defense: 0.936
+      dmg%: 0.936
+      critical-strike-chance: 0.936
+      critical-strike-power: 0.936
+      damage-reduction: 1.076
+      lifesteal: 1.497
+      cooldown-reduction: 0.936
+      dodge-rating: 0.936
+      block-rating: 0.936
+      parry-rating: 0.936
+      max-mana: 0.936
+      movement-speed: 0.936
+    note: 'Huyết tu: máu dày, hút máu, càng đánh càng lì.'
+  hu_khong_dao:
+    name: Hư Không Đạo
+    fused: false
+    weapon-slot: dagger
+    weapon: Chủy thủ / hư không nhận
+    emphasis:
+      dodge-rating: 1.6
+      movement-speed: 1.5
+      cooldown-reduction: 1.3
+      critical-strike-chance: 1.15
+    weights:
+      attack-damage: 0.952
+      max-health: 0.952
+      defense: 0.952
+      dmg%: 0.952
+      critical-strike-chance: 1.095
+      critical-strike-power: 0.952
+      damage-reduction: 0.952
+      lifesteal: 0.952
+      cooldown-reduction: 1.238
+      dodge-rating: 1.524
+      block-rating: 0.952
+      parry-rating: 0.952
+      max-mana: 0.952
+      movement-speed: 1.429
+    note: 'Hư Không tu: né tránh, cơ động, chiêu hồi nhanh.'
+  tich_diet_dao:
+    name: Tịch Diệt Đạo
+    fused: false
+    weapon-slot: weapon_2h
+    weapon: Trọng khí (trọng kiếm, đại phủ, kích)
+    emphasis:
+      attack-damage: 1.15
+      dmg%: 1.25
+    weights:
+      attack-damage: 1.083
+      max-health: 0.942
+      defense: 0.942
+      dmg%: 1.177
+      critical-strike-chance: 0.942
+      critical-strike-power: 0.942
+      damage-reduction: 0.942
+      lifesteal: 0.942
+      cooldown-reduction: 0.942
+      dodge-rating: 0.942
+      block-rating: 0.942
+      parry-rating: 0.942
+      max-mana: 0.942
+      movement-speed: 0.942
+    note: 'Tịch Diệt tu: một đòn nặng nhất, phòng thủ mỏng nhất.'
+  loi_dao:
+    name: Lôi Đạo
+    fused: false
+    weapon-slot: staff
+    weapon: Lôi trượng / pháp khí
+    emphasis:
+      critical-strike-power: 1.45
+      dmg%: 1.15
+      max-mana: 1.3
+    weights:
+      attack-damage: 0.946
+      max-health: 0.946
+      defense: 0.946
+      dmg%: 1.087
+      critical-strike-chance: 0.946
+      critical-strike-power: 1.371
+      damage-reduction: 0.946
+      lifesteal: 0.946
+      cooldown-reduction: 0.946
+      dodge-rating: 0.946
+      block-rating: 0.946
+      parry-rating: 0.946
+      max-mana: 1.229
+      movement-speed: 0.946
+    note: 'Lôi tu: chí mạng nổ mạnh, nhiều linh lực cho lôi pháp.'
+  thoi_dao:
+    name: Thời Đạo
+    fused: false
+    weapon-slot: staff
+    weapon: Thời luân / pháp khí
+    emphasis:
+      cooldown-reduction: 1.6
+      defense: 1.2
+      max-mana: 1.4
+      max-health: 1.1
+    weights:
+      attack-damage: 0.935
+      max-health: 1.029
+      defense: 1.122
+      dmg%: 0.935
+      critical-strike-chance: 0.935
+      critical-strike-power: 0.935
+      damage-reduction: 0.935
+      lifesteal: 0.935
+      cooldown-reduction: 1.496
+      dodge-rating: 0.935
+      block-rating: 0.935
+      parry-rating: 0.935
+      max-mana: 1.309
+      movement-speed: 0.935
+    note: 'Thời tu: hồi chiêu ngắn, trụ lâu, khống chế.'
+  huyet_kiem_dao:
+    name: Huyết Kiếm Đạo
+    fused: true
+    weapon-slot: weapon_1h
+    weapon: Huyết kiếm
+    emphasis:
+      attack-damage: 1.08
+      lifesteal: 1.5
+      critical-strike-chance: 1.2
+      max-health: 1.1
+    weights:
+      attack-damage: 1.113
+      max-health: 1.134
+      defense: 1.031
+      dmg%: 1.031
+      critical-strike-chance: 1.237
+      critical-strike-power: 1.031
+      damage-reduction: 1.031
+      lifesteal: 1.547
+      cooldown-reduction: 1.031
+      dodge-rating: 1.031
+      block-rating: 1.031
+      parry-rating: 1.031
+      max-mana: 1.031
+      movement-speed: 1.031
+    note: 'Dung hợp Kiếm + Huyết: kiếm chí mạng kèm hút máu.'
+  hu_diet_dao:
+    name: Hư Diệt Đạo
+    fused: true
+    weapon-slot: weapon_2h
+    weapon: Hư diệt kích / trọng nhận
+    emphasis:
+      attack-damage: 1.12
+      dmg%: 1.25
+      dodge-rating: 1.4
+    weights:
+      attack-damage: 1.154
+      max-health: 1.031
+      defense: 1.031
+      dmg%: 1.288
+      critical-strike-chance: 1.031
+      critical-strike-power: 1.031
+      damage-reduction: 1.031
+      lifesteal: 1.031
+      cooldown-reduction: 1.031
+      dodge-rating: 1.443
+      block-rating: 1.031
+      parry-rating: 1.031
+      max-mana: 1.031
+      movement-speed: 1.031
+    note: 'Dung hợp Hư Không + Tịch Diệt: đòn nặng mà vẫn khó bị đánh trúng.'
+  loi_kiem_dao:
+    name: Lôi Kiếm Đạo
+    fused: true
+    weapon-slot: weapon_1h
+    weapon: Lôi kiếm
+    emphasis:
+      critical-strike-chance: 1.25
+      critical-strike-power: 1.4
+      attack-damage: 1.05
+    weights:
+      attack-damage: 1.089
+      max-health: 1.038
+      defense: 1.038
+      dmg%: 1.038
+      critical-strike-chance: 1.297
+      critical-strike-power: 1.453
+      damage-reduction: 1.038
+      lifesteal: 1.038
+      cooldown-reduction: 1.038
+      dodge-rating: 1.038
+      block-rating: 1.038
+      parry-rating: 1.038
+      max-mana: 1.038
+      movement-speed: 1.038
+    note: 'Dung hợp Lôi + Kiếm: chí mạng cao nhất trong các đạo.'

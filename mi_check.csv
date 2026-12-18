@@ -1,0 +1,356 @@
+﻿type,id,slot,tier,required-level,required-realm,fits from,over,stats
+ARMOR,TITAN_ARMOR,chestplate,LEGENDARY,0,,tier 11 Thái Ất Chân Tiên,armor 20 > 9.2,armor=20; max-health=500
+ARMOR,DRAGON_HELMET,helmet,EPIC,0,,tier 1 Luyện Khí,,armor=3.5; armor-toughness=3; block-rating=4.32; defense=1; lifesteal=1; magic-damage-reduction=3.51; max-health=4
+ARMOR,DRAGON_CHESTPLATE,chestplate,EPIC,0,,tier 1 Luyện Khí,magic-damage-reduction 9.36 > 5; block-rating 5.4 > 5,armor=7; armor-toughness=3; block-rating=5.4; magic-damage-reduction=9.36; max-health=10
+ARMOR,DRAGON_LEGGINGS,leggings,EPIC,0,,tier 1 Luyện Khí,magic-damage-reduction 5.85 > 5,armor=5; armor-toughness=3; block-rating=4.86; magic-damage-reduction=5.85; max-health=7
+ARMOR,DRAGON_BOOTS,boots,EPIC,0,,tier 1 Luyện Khí,,armor=3.5; armor-toughness=3; block-rating=4.32; magic-damage-reduction=3.51; max-health=4
+ARMOR,SPELLCASTER_HELMET,helmet,UNCOMMON,1,,tier 4 Nguyên Anh,block-rating 8.4 > 3.5; magic-damage-reduction 25 > 3.5,armor=2; armor-toughness=1; block-rating=8.4; magic-damage-reduction=25; max-mana=6
+ARMOR,SPELLCASTER_CHESTPLATE,chestplate,UNCOMMON,1,,tier 4 Nguyên Anh,block-rating 12 > 3.5; magic-damage-reduction 25 > 3.5,armor=4; armor-toughness=1; block-rating=12; magic-damage-reduction=25; max-mana=6
+ARMOR,SPELLCASTER_LEGGINGS,leggings,UNCOMMON,1,,tier 4 Nguyên Anh,block-rating 10.2 > 3.5; magic-damage-reduction 25 > 3.5,armor=3; armor-toughness=1; block-rating=10.2; magic-damage-reduction=25; max-mana=6
+ARMOR,SPELLCASTER_BOOTS,boots,UNCOMMON,1,,tier 4 Nguyên Anh,block-rating 8.4 > 3.5; magic-damage-reduction 25 > 3.5,armor=2; armor-toughness=1; block-rating=8.4; magic-damage-reduction=25; max-mana=6
+ARMOR,OMNIELEMENTAL_HELMET,helmet,EPIC,15,,tier 1 Luyện Khí,block-rating 11.4 > 5; dmg% 15.93 > 3,armor=4.5; armor-toughness=2.5; block-rating=11.4; dmg%=15.93; magic-damage=15.93; max-health=5
+ARMOR,OMNIELEMENTAL_CHESTPLATE,chestplate,EPIC,15,,tier 1 Luyện Khí,armor 9.5 > 8; block-rating 13.8 > 5; dmg% 22.43 > 3,armor=9.5; armor-toughness=2.5; block-rating=13.8; dmg%=22.43; magic-damage=22.43; max-health=5
+ARMOR,OMNIELEMENTAL_LEGGINGS,leggings,EPIC,15,,tier 1 Luyện Khí,block-rating 12 > 5; dmg% 18.53 > 3,armor=7; armor-toughness=2.5; block-rating=12; dmg%=18.53; magic-damage=18.53; max-health=5
+ARMOR,OMNIELEMENTAL_BOOTS,boots,EPIC,15,,tier 1 Luyện Khí,block-rating 8.4 > 5; dmg% 13.33 > 3,armor=3; armor-toughness=2.5; block-rating=8.4; dmg%=13.33; magic-damage=13.33; max-health=5
+ARMOR,UNDEAD_SLAYER_HELMET,helmet,MYTHIC,80,,tier 1 Luyện Khí,damage-reduction 5 > 2.6; physical-damage-reduction 8 > 6.5; magic-damage-reduction 20 > 6.5; dmg% 20 > 3.9,armor=8; armor-toughness=4; damage-reduction=5; dmg%=20; knockback-resistance=0.25; magic-damage-reduction=20; physical-damage=5; physical-damage-reduction=8; pve-damage-reduction=5; undead-damage=15
+ARMOR,UNDEAD_SLAYER_CHESTPLATE,chestplate,MYTHIC,80,,tier 1 Luyện Khí,armor 11 > 10.4; damage-reduction 10 > 6.5; physical-damage-reduction 15 > 6.5; magic-damage-reduction 50 > 6.5; pve-damage-reduction 10 > 6.5; dmg% 20 > 3.9,armor=11; armor-toughness=4; damage-reduction=10; dmg%=20; knockback-resistance=0.25; magic-damage-reduction=50; physical-damage=5; physical-damage-reduction=15; pve-damage-reduction=10; undead-damage=15
+ARMOR,UNDEAD_SLAYER_LEGGINGS,leggings,MYTHIC,0,,tier 1 Luyện Khí,damage-reduction 8 > 3.9; physical-damage-reduction 10 > 6.5; magic-damage-reduction 30 > 6.5; pve-damage-reduction 8 > 6.5; dmg% 20 > 3.9,armor=10; armor-toughness=4; damage-reduction=8; dmg%=20; knockback-resistance=0.25; magic-damage-reduction=30; physical-damage=5; physical-damage-reduction=10; pve-damage-reduction=8; undead-damage=15
+ARMOR,UNDEAD_SLAYER_BOOTS,boots,MYTHIC,80,,tier 1 Luyện Khí,damage-reduction 5 > 2.6; physical-damage-reduction 8 > 6.5; magic-damage-reduction 20 > 6.5; dmg% 20 > 3.9,armor=8; armor-toughness=4; damage-reduction=5; dmg%=20; knockback-resistance=0.25; magic-damage-reduction=20; physical-damage=5; physical-damage-reduction=8; pve-damage-reduction=5; undead-damage=15
+ARMOR,STEEL_HELMET,helmet,COMMON,3,,tier 1 Luyện Khí,block-rating 7.72 > 2.75,armor=2.5; block-rating=7.72; knockback-resistance=0.03
+ARMOR,STEEL_CHESTPLATE,chestplate,COMMON,3,,tier 1 Luyện Khí,block-rating 7.72 > 2.75; armor 6.5 > 4.4,armor=6.5; block-rating=7.72; knockback-resistance=0.03
+ARMOR,STEEL_LEGGINGS,leggings,COMMON,3,,tier 1 Luyện Khí,block-rating 7.72 > 2.75; armor 5.5 > 4.4,armor=5.5; block-rating=7.72; knockback-resistance=0.03
+ARMOR,STEEL_BOOTS,boots,COMMON,3,,tier 1 Luyện Khí,block-rating 7.72 > 2.75,armor=2.5; block-rating=7.72; knockback-resistance=0.03
+ARMOR,ARCANE_HELM,helmet,RARE,4,,tier 6 Phản Hư,dmg% 15 > 2.55,armor=2; dmg%=15; magic-damage=15; max-mana=10
+ARMOR,ARCANE_CHESTPLATE,chestplate,RARE,4,,tier 6 Phản Hư,dmg% 15 > 2.55,armor=6; dmg%=15; magic-damage=15; max-mana=10
+ARMOR,ARCANE_LEGGINGS,leggings,RARE,4,,tier 6 Phản Hư,dmg% 15 > 2.55,armor=5; dmg%=15; magic-damage=15; max-mana=10
+ARMOR,ARCANE_BOOTS,boots,RARE,4,,tier 6 Phản Hư,dmg% 15 > 2.55,armor=2; dmg%=15; magic-damage=15; max-mana=10
+ARMOR,GINGERBREAD_HELM,helmet,EPIC,2,,tier 1 Luyện Khí,,armor=2; max-health=2; parry-rating=5
+ARMOR,GINGERBREAD_TUNIC,chestplate,EPIC,2,,tier 1 Luyện Khí,,armor=6; max-health=2; parry-rating=5
+ARMOR,GINGERBREAD_LEGGINGS,leggings,EPIC,2,,tier 1 Luyện Khí,,armor=5; max-health=2; parry-rating=5
+ARMOR,GINGERBREAD_BOOTS,boots,EPIC,2,,tier 1 Luyện Khí,,armor=2; max-health=2; parry-rating=5
+ARMOR,SHADOWVEIL,helmet,RARE,0,,tier 3 Kết Đan,,armor=3; armor-toughness=2; max-health=10
+ARMOR,SHADOWROBE,chestplate,RARE,0,,tier 3 Kết Đan,magic-damage-reduction 25 > 4.25; armor 8 > 6.8,armor=8; armor-toughness=2; magic-damage-reduction=25; max-health=16
+ARMOR,SHADOWLEGGINGS,leggings,RARE,0,,tier 3 Kết Đan,magic-damage-reduction 25 > 4.25,armor=6; armor-toughness=2; magic-damage-reduction=25; max-health=14
+ARMOR,SHADOWBOOTS,boots,RARE,0,,tier 3 Kết Đan,,armor=3; armor-toughness=2; max-health=8; movement-speed=0.01
+ARMOR,HELMET_OF_THE_SEA,helmet,RARE,10,,tier 10 Kim Tiên,cooldown-reduction 20 > 2.55; dmg% 67.5 > 2.55,attack-damage=9.1; cooldown-reduction=20; dmg%=67.5; magic-damage=13.75; physical-damage=20; pve-damage=20; weapon-damage=13.75
+ARMOR,MOON_BOOTS,boots,EPIC,0,,tier 1 Luyện Khí,,armor=3; armor-toughness=1.5
+ARMOR,CONTROL_DEVICES,helmet,RARE,0,,tier 1 Luyện Khí,,armor=7; armor-toughness=2
+ARMOR,DEAD_PHARAOH_HELMET,helmet,EPIC,9,,tier 1 Luyện Khí,dmg% 30 > 3,armor=4; dmg%=30; undead-damage=30
+ARMOR,MOSSY_SKELETON_SKULL,helmet,EPIC,6,,tier 1 Luyện Khí,,armor=3.5; knockback-resistance=0.1
+ARMOR,SKELETON_CROWN,helmet,EPIC,9,,tier 1 Luyện Khí,,armor=3; movement-speed=0.01
+ARMOR,WYVERN_CAP,helmet,EPIC,10,,tier 1 Luyện Khí,,armor=2.5
+ARMOR,TRAVEL_BOOTS,boots,EPIC,0,,tier 1 Luyện Khí,,armor=2; movement-speed=0.01
+ARMOR,GARGOYLE_CHESTPLATE,chestplate,EPIC,0,,tier 1 Luyện Khí,,armor=6; max-health=10
+ARMOR,SHRINKING_BOOTS,boots,EPIC,0,,tier 1 Luyện Khí,,movement-speed=0.02
+ARMOR,MYTHRIL_CHAINMAIL,chestplate,UNCOMMON,4,,tier 1 Luyện Khí,block-rating 14.62 > 3.5,armor=5; block-rating=14.62
+ARMOR,CURSED_WITHER_SKULL,helmet,EPIC,30,,tier 1 Luyện Khí,,armor=3; armor-toughness=2
+ARMOR,LARGE_MOTHRON_WINGS,chestplate,RARE,0,,tier 1 Luyện Khí,,
+ARMOR,FIREPROOF_JACKET,chestplate,EPIC,0,,tier 1 Luyện Khí,,
+ARMOR,BEE_WINGS,chestplate,EPIC,0,,tier 1 Luyện Khí,movement-speed 0.02 > 0.01,movement-speed=0.02
+ARMOR,SOULWALKER,boots,EPIC,0,,tier 1 Luyện Khí,,armor=3
+ARMOR,DIVING_BOOTS,boots,EPIC,0,,tier 1 Luyện Khí,,
+ARMOR,GIAP_THIEN_LONG_CO,chestplate,MYTHIC,0,,tier 4 Nguyên Anh,armor 11 > 10.4; armor-toughness 5 > 3.9; damage-reduction 8 > 6.5,armor=11; armor-toughness=5; damage-reduction=8; knockback-resistance=10; max-health=45
+ARMOR,RECRUIT_HELMET,helmet,COMMON,1,,tier 4 Nguyên Anh,,defense=1; max-health=10
+ARMOR,RECRUIT_CHESTPLATE,chestplate,COMMON,1,,tier 4 Nguyên Anh,,defense=2; max-health=16
+ARMOR,RECRUIT_LEGGINGS,leggings,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=8
+ARMOR,RECRUIT_BOOTS,boots,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=6
+ARMOR,NOVICE_HELMET,helmet,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=6
+ARMOR,NOVICE_CHESTPLATE,chestplate,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=10
+ARMOR,NOVICE_LEGGINGS,leggings,COMMON,1,,tier 1 Luyện Khí,,defense=1; max-health=5
+ARMOR,NOVICE_BOOTS,boots,COMMON,1,,tier 3 Kết Đan,,max-health=4
+ARMOR,SCOUT_HELMET,helmet,COMMON,1,,tier 4 Nguyên Anh,,defense=1; max-health=8
+ARMOR,SCOUT_CHESTPLATE,chestplate,COMMON,1,,tier 3 Kết Đan,,defense=2; max-health=12
+ARMOR,SCOUT_LEGGINGS,leggings,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=6
+ARMOR,SCOUT_BOOTS,boots,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=4
+ARMOR,BANDIT_HELMET,helmet,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=7
+ARMOR,BANDIT_CHESTPLATE,chestplate,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=11
+ARMOR,BANDIT_LEGGINGS,leggings,COMMON,1,,tier 3 Kết Đan,,defense=1; max-health=6
+ARMOR,BANDIT_BOOTS,boots,COMMON,1,,tier 3 Kết Đan,,max-health=4
+ARMOR,ACOLYTE_HELMET,helmet,COMMON,1,,tier 5 Hóa Thần,,defense=2; max-health=14
+ARMOR,ACOLYTE_CHESTPLATE,chestplate,COMMON,1,,tier 5 Hóa Thần,,defense=3; max-health=22
+ARMOR,ACOLYTE_LEGGINGS,leggings,COMMON,1,,tier 4 Nguyên Anh,,defense=2; max-health=11
+ARMOR,ACOLYTE_BOOTS,boots,COMMON,1,,tier 4 Nguyên Anh,,defense=1; max-health=8
+ARMOR,IRONGUARD_HELMET,helmet,UNCOMMON,15,,tier 6 Phản Hư,,defense=3; max-health=22
+ARMOR,IRONGUARD_CHESTPLATE,chestplate,UNCOMMON,15,,tier 5 Hóa Thần,,defense=6; max-health=36
+ARMOR,IRONGUARD_LEGGINGS,leggings,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=4; max-health=18
+ARMOR,IRONGUARD_BOOTS,boots,UNCOMMON,15,,tier 5 Hóa Thần,,defense=2; max-health=14
+ARMOR,SCHOLAR_HELMET,helmet,UNCOMMON,15,,tier 5 Hóa Thần,,defense=2; max-health=15
+ARMOR,SCHOLAR_CHESTPLATE,chestplate,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=3; max-health=24
+ARMOR,SCHOLAR_LEGGINGS,leggings,UNCOMMON,15,,tier 3 Kết Đan,,defense=2; max-health=12
+ARMOR,SCHOLAR_BOOTS,boots,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=1; max-health=9
+ARMOR,WINDRUNNER_HELMET,helmet,UNCOMMON,15,,tier 5 Hóa Thần,,defense=2; max-health=18
+ARMOR,WINDRUNNER_CHESTPLATE,chestplate,UNCOMMON,15,,tier 5 Hóa Thần,,defense=4; max-health=28
+ARMOR,WINDRUNNER_LEGGINGS,leggings,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=2; max-health=14
+ARMOR,WINDRUNNER_BOOTS,boots,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=2; max-health=10
+ARMOR,SHADOWROGUE_HELMET,helmet,UNCOMMON,15,,tier 5 Hóa Thần,,defense=2; max-health=16
+ARMOR,SHADOWROGUE_CHESTPLATE,chestplate,UNCOMMON,15,,tier 5 Hóa Thần,,defense=3; max-health=26
+ARMOR,SHADOWROGUE_LEGGINGS,leggings,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=2; max-health=13
+ARMOR,SHADOWROGUE_BOOTS,boots,UNCOMMON,15,,tier 4 Nguyên Anh,,defense=1; max-health=10
+ARMOR,CRUSADER_HELMET,helmet,UNCOMMON,15,,tier 7 Độ Kiếp,,defense=4; max-health=30
+ARMOR,CRUSADER_CHESTPLATE,chestplate,UNCOMMON,15,,tier 6 Phản Hư,,defense=8; max-health=48
+ARMOR,CRUSADER_LEGGINGS,leggings,UNCOMMON,15,,tier 5 Hóa Thần,,defense=5; max-health=24
+ARMOR,CRUSADER_BOOTS,boots,UNCOMMON,15,,tier 6 Phản Hư,,defense=3; max-health=18
+ARMOR,BERSERKER_HELMET,helmet,RARE,30,,tier 7 Độ Kiếp,,defense=6; max-health=45
+ARMOR,BERSERKER_CHESTPLATE,chestplate,RARE,30,,tier 7 Độ Kiếp,,defense=11; max-health=72
+ARMOR,BERSERKER_LEGGINGS,leggings,RARE,30,,tier 6 Phản Hư,,defense=7; max-health=36
+ARMOR,BERSERKER_BOOTS,boots,RARE,30,,tier 6 Phản Hư,,defense=4; max-health=27
+ARMOR,FROST_HELMET,helmet,RARE,30,,tier 6 Phản Hư,,defense=4; max-health=30
+ARMOR,FROST_CHESTPLATE,chestplate,RARE,30,,tier 6 Phản Hư,,defense=7; max-health=48
+ARMOR,FROST_LEGGINGS,leggings,RARE,30,,tier 5 Hóa Thần,,defense=4; max-health=24
+ARMOR,FROST_BOOTS,boots,RARE,30,,tier 5 Hóa Thần,,defense=3; max-health=18
+ARMOR,HAWKEYE_HELMET,helmet,RARE,30,,tier 6 Phản Hư,,defense=4; max-health=35
+ARMOR,HAWKEYE_CHESTPLATE,chestplate,RARE,30,,tier 6 Phản Hư,,defense=8; max-health=56
+ARMOR,HAWKEYE_LEGGINGS,leggings,RARE,30,,tier 5 Hóa Thần,,defense=5; max-health=28
+ARMOR,HAWKEYE_BOOTS,boots,RARE,30,,tier 6 Phản Hư,,defense=3; max-health=21
+ARMOR,VENOM_HELMET,helmet,RARE,30,,tier 6 Phản Hư,,defense=4; max-health=32
+ARMOR,VENOM_CHESTPLATE,chestplate,RARE,30,,tier 6 Phản Hư,,defense=7; max-health=52
+ARMOR,VENOM_LEGGINGS,leggings,RARE,30,,tier 5 Hóa Thần,,defense=4; max-health=26
+ARMOR,VENOM_BOOTS,boots,RARE,30,,tier 5 Hóa Thần,,defense=3; max-health=20
+ARMOR,RADIANT_HELMET,helmet,RARE,30,,tier 8 Đại Thừa,,defense=8; max-health=60
+ARMOR,RADIANT_CHESTPLATE,chestplate,RARE,30,,tier 8 Đại Thừa,,defense=16; max-health=96
+ARMOR,RADIANT_LEGGINGS,leggings,RARE,30,,tier 7 Độ Kiếp,,defense=10; max-health=48
+ARMOR,RADIANT_BOOTS,boots,RARE,30,,tier 7 Độ Kiếp,,defense=6; max-health=36
+ARMOR,DRAGONSCALE_HELMET,helmet,EPIC,45,,tier 8 Đại Thừa,,defense=11; max-health=80
+ARMOR,DRAGONSCALE_CHESTPLATE,chestplate,EPIC,45,,tier 8 Đại Thừa,,defense=22; max-health=128
+ARMOR,DRAGONSCALE_LEGGINGS,leggings,EPIC,45,,tier 7 Độ Kiếp,,defense=14; max-health=64
+ARMOR,DRAGONSCALE_BOOTS,boots,EPIC,45,,tier 7 Độ Kiếp,,defense=8; max-health=48
+ARMOR,INFERNO_HELMET,helmet,EPIC,45,,tier 7 Độ Kiếp,,defense=7; max-health=55
+ARMOR,INFERNO_CHESTPLATE,chestplate,EPIC,45,,tier 7 Độ Kiếp,,defense=14; max-health=88
+ARMOR,INFERNO_LEGGINGS,leggings,EPIC,45,,tier 6 Phản Hư,,defense=9; max-health=44
+ARMOR,INFERNO_BOOTS,boots,EPIC,45,,tier 6 Phản Hư,,defense=5; max-health=33
+ARMOR,TEMPEST_HELMET,helmet,EPIC,45,,tier 8 Đại Thừa,,defense=8; max-health=62
+ARMOR,TEMPEST_CHESTPLATE,chestplate,EPIC,45,,tier 7 Độ Kiếp,,defense=15; max-health=100
+ARMOR,TEMPEST_LEGGINGS,leggings,EPIC,45,,tier 6 Phản Hư,,defense=10; max-health=50
+ARMOR,TEMPEST_BOOTS,boots,EPIC,45,,tier 7 Độ Kiếp,,defense=6; max-health=38
+ARMOR,NIGHTSHADE_HELMET,helmet,EPIC,45,,tier 7 Độ Kiếp,,defense=7; max-health=58
+ARMOR,NIGHTSHADE_CHESTPLATE,chestplate,EPIC,45,,tier 7 Độ Kiếp,,defense=14; max-health=92
+ARMOR,NIGHTSHADE_LEGGINGS,leggings,EPIC,45,,tier 6 Phản Hư,,defense=9; max-health=46
+ARMOR,NIGHTSHADE_BOOTS,boots,EPIC,45,,tier 6 Phản Hư,,defense=5; max-health=34
+ARMOR,TEMPLAR_HELMET,helmet,EPIC,45,,tier 9 Chân Tiên,,defense=14; max-health=105
+ARMOR,TEMPLAR_CHESTPLATE,chestplate,EPIC,45,,tier 8 Đại Thừa,,defense=28; max-health=168
+ARMOR,TEMPLAR_LEGGINGS,leggings,EPIC,45,,tier 8 Đại Thừa,,defense=18; max-health=84
+ARMOR,TEMPLAR_BOOTS,boots,EPIC,45,,tier 8 Đại Thừa,,defense=10; max-health=63
+ARMOR,WARLORD_HELMET,helmet,LEGENDARY,65,,tier 9 Chân Tiên,,defense=19; max-health=138
+ARMOR,WARLORD_CHESTPLATE,chestplate,LEGENDARY,65,,tier 9 Chân Tiên,,defense=38; max-health=220
+ARMOR,WARLORD_LEGGINGS,leggings,LEGENDARY,65,,tier 8 Đại Thừa,,defense=24; max-health=110
+ARMOR,WARLORD_BOOTS,boots,LEGENDARY,65,,tier 8 Đại Thừa,,defense=14; max-health=82
+ARMOR,ASTRAL_HELMET,helmet,LEGENDARY,65,,tier 8 Đại Thừa,,defense=12; max-health=95
+ARMOR,ASTRAL_CHESTPLATE,chestplate,LEGENDARY,65,,tier 8 Đại Thừa,,defense=24; max-health=152
+ARMOR,ASTRAL_LEGGINGS,leggings,LEGENDARY,65,,tier 7 Độ Kiếp,,defense=15; max-health=76
+ARMOR,ASTRAL_BOOTS,boots,LEGENDARY,65,,tier 7 Độ Kiếp,,defense=9; max-health=57
+ARMOR,THUNDERLORD_HELMET,helmet,LEGENDARY,65,,tier 8 Đại Thừa,,defense=13; max-health=105
+ARMOR,THUNDERLORD_CHESTPLATE,chestplate,LEGENDARY,65,,tier 8 Đại Thừa,,defense=26; max-health=168
+ARMOR,THUNDERLORD_LEGGINGS,leggings,LEGENDARY,65,,tier 7 Độ Kiếp,,defense=16; max-health=84
+ARMOR,THUNDERLORD_BOOTS,boots,LEGENDARY,65,,tier 8 Đại Thừa,,defense=10; max-health=63
+ARMOR,BLOODSHADE_HELMET,helmet,LEGENDARY,65,,tier 8 Đại Thừa,,defense=12; max-health=100
+ARMOR,BLOODSHADE_CHESTPLATE,chestplate,LEGENDARY,65,,tier 8 Đại Thừa,,defense=24; max-health=160
+ARMOR,BLOODSHADE_LEGGINGS,leggings,LEGENDARY,65,,tier 7 Độ Kiếp,,defense=15; max-health=80
+ARMOR,BLOODSHADE_BOOTS,boots,LEGENDARY,65,,tier 8 Đại Thừa,,defense=9; max-health=60
+ARMOR,SERAPH_HELMET,helmet,LEGENDARY,65,,tier 10 Kim Tiên,,defense=24; max-health=188
+ARMOR,SERAPH_CHESTPLATE,chestplate,LEGENDARY,65,,tier 9 Chân Tiên,,defense=48; max-health=300
+ARMOR,SERAPH_LEGGINGS,leggings,LEGENDARY,65,,tier 9 Chân Tiên,,defense=30; max-health=150
+ARMOR,SERAPH_BOOTS,boots,LEGENDARY,65,,tier 9 Chân Tiên,,defense=18; max-health=112
+ARMOR,GENESIS_HELMET,helmet,MYTHIC,85,,tier 10 Kim Tiên,,defense=32; max-health=238
+ARMOR,GENESIS_CHESTPLATE,chestplate,MYTHIC,85,,tier 10 Kim Tiên,,defense=64; max-health=380
+ARMOR,GENESIS_LEGGINGS,leggings,MYTHIC,85,,tier 9 Chân Tiên,,defense=40; max-health=190
+ARMOR,GENESIS_BOOTS,boots,MYTHIC,85,,tier 9 Chân Tiên,,defense=24; max-health=142
+ARMOR,CHAOS_HELMET,helmet,MYTHIC,85,,tier 9 Chân Tiên,,defense=22; max-health=170
+ARMOR,CHAOS_CHESTPLATE,chestplate,MYTHIC,85,,tier 9 Chân Tiên,,defense=44; max-health=272
+ARMOR,CHAOS_LEGGINGS,leggings,MYTHIC,85,,tier 8 Đại Thừa,,defense=28; max-health=136
+ARMOR,CHAOS_BOOTS,boots,MYTHIC,85,,tier 9 Chân Tiên,,defense=16; max-health=102
+ARMOR,NEBULA_HELMET,helmet,MYTHIC,85,,tier 9 Chân Tiên,,defense=23; max-health=180
+ARMOR,NEBULA_CHESTPLATE,chestplate,MYTHIC,85,,tier 9 Chân Tiên,,defense=46; max-health=288
+ARMOR,NEBULA_LEGGINGS,leggings,MYTHIC,85,,tier 8 Đại Thừa,,defense=29; max-health=144
+ARMOR,NEBULA_BOOTS,boots,MYTHIC,85,,tier 9 Chân Tiên,,defense=17; max-health=108
+ARMOR,ABYSSAL_HELMET,helmet,MYTHIC,85,,tier 9 Chân Tiên,,defense=22; max-health=175
+ARMOR,ABYSSAL_CHESTPLATE,chestplate,MYTHIC,85,,tier 9 Chân Tiên,,defense=44; max-health=280
+ARMOR,ABYSSAL_LEGGINGS,leggings,MYTHIC,85,,tier 8 Đại Thừa,,defense=28; max-health=140
+ARMOR,ABYSSAL_BOOTS,boots,MYTHIC,85,,tier 9 Chân Tiên,,defense=16; max-health=105
+ARMOR,ETERNAL_HELMET,helmet,MYTHIC,85,,tier 11 Thái Ất Chân Tiên,,defense=42; max-health=338
+ARMOR,ETERNAL_CHESTPLATE,chestplate,MYTHIC,85,,tier 11 Thái Ất Chân Tiên,,defense=84; max-health=540
+ARMOR,ETERNAL_LEGGINGS,leggings,MYTHIC,85,,tier 10 Kim Tiên,,defense=52; max-health=270
+ARMOR,ETERNAL_BOOTS,boots,MYTHIC,85,,tier 10 Kim Tiên,,defense=32; max-health=202
+ARTIFACT,TEST,artifact,EPIC,0,,tier 1 Luyện Khí,,
+ARTIFACT,TEST2,artifact,EPIC,0,,tier 1 Luyện Khí,,
+ARTIFACT,TEST3,artifact,EPIC,0,,tier 1 Luyện Khí,,
+AXE,EXECUTIONER_AXE,weapon_1h,RARE,10,,tier 6 Phản Hư,dmg% 37.6 > 12.75,attack-damage=21.6; attack-speed=1; dmg%=37.6; physical-damage=25; weapon-damage=12.6
+AXE,UNDEAD_SLAYER,weapon_1h,EPIC,15,,tier 3 Kết Đan,critical-strike-chance 30 > 10; critical-strike-power 72.36 > 20; dmg% 410 > 15,attack-damage=8.54; attack-speed=1.1; critical-strike-chance=30; critical-strike-power=72.36; dmg%=410; physical-damage=10; pve-damage=50; undead-damage=350
+AXE,BUTCHER_AXE,weapon_1h,UNCOMMON,0,,tier 3 Kết Đan,critical-strike-power 248 > 14,attack-damage=7.32; attack-speed=0.7; critical-strike-chance=5; critical-strike-power=248
+AXE,BONE_CRACKER,weapon_2h,COMMON,4,,tier 4 Nguyên Anh,armor-toughness 2 > 1.65,armor-toughness=2; attack-damage=11.91; attack-speed=0.45
+AXE,SKULL_BREAKER,weapon_2h,COMMON,9,,tier 5 Hóa Thần,,attack-damage=17.95; attack-speed=0.4
+AXE,SILVER_AXE,weapon_1h,EPIC,0,,tier 3 Kết Đan,,attack-damage=9.97; attack-speed=1; critical-strike-chance=6.84
+AXE,THE_UNBREAKABLE,weapon_2h,RARE,0,,tier 4 Nguyên Anh,,attack-damage=14.64; attack-speed=0.9
+BOW,COMPOSITE_BOW,bow,EPIC,0,,tier 3 Kết Đan,critical-strike-chance 30 > 10,attack-damage=9.1; critical-strike-chance=30
+BOW,HELL_BOW,bow,RARE,0,,tier 4 Nguyên Anh,critical-strike-chance 49.7 > 8.5; dmg% 29.25 > 12.75,attack-damage=12.88; critical-strike-chance=49.7; critical-strike-power=14.62; dmg%=29.25; pve-damage=29.25
+BOW,MARKING_BOW,bow,EPIC,10,,tier 1 Luyện Khí,dodge-rating 10 > 5,attack-damage=8.54; dodge-rating=10
+BOW,NETHERITE_BOW,bow,RARE,14,,tier 6 Phản Hư,dmg% 37.52 > 12.75,attack-damage=30.5; dmg%=37.52; projectile-damage=11.12; pvp-damage=26.4
+BOW,PRECISION_BOW,bow,RARE,5,,tier 5 Hóa Thần,critical-strike-chance 18.3 > 8.5; critical-strike-power 48.3 > 17,attack-damage=19.8; critical-strike-chance=18.3; critical-strike-power=48.3; dmg%=8.4; projectile-damage=8.4
+BOW,SCOUT_BOW,bow,COMMON,1,,tier 6 Phản Hư,movement-speed 0.02 > 0.01; dmg% 10 > 8.25,attack-damage=17.08; dmg%=10; movement-speed=0.02; projectile-damage=10
+BOW,WINDRUNNER_BOW,bow,UNCOMMON,15,,tier 7 Độ Kiếp,critical-strike-chance 8 > 7; dmg% 22 > 10.5,attack-damage=36.6; critical-strike-chance=8; dmg%=22; projectile-damage=22
+BOW,HAWKEYE_BOW,bow,RARE,30,,tier 8 Đại Thừa,critical-strike-chance 15 > 8.5; dmg% 45 > 12.75,attack-damage=70.76; critical-strike-chance=15; dmg%=45; projectile-damage=45
+BOW,TEMPEST_BOW,bow,EPIC,45,,tier 9 Chân Tiên,critical-strike-chance 22 > 10; dmg% 85 > 15,attack-damage=120; critical-strike-chance=22; dmg%=85; projectile-damage=85
+BOW,THUNDERLORD_BOW,bow,LEGENDARY,65,,tier 10 Kim Tiên,critical-strike-chance 32 > 11.5; dmg% 145 > 17.25,attack-damage=207; critical-strike-chance=32; dmg%=145; projectile-damage=145
+BOW,NEBULA_BOW,bow,MYTHIC,85,,tier 11 Thái Ất Chân Tiên,critical-strike-chance 50 > 13; dmg% 270 > 19.5,attack-damage=360; critical-strike-chance=50; dmg%=270; projectile-damage=270
+CATALYST,NATURES_GIFT,staff,EPIC,4,,tier 1 Luyện Khí,,dmg%=18.75; magic-damage=18.75
+CATALYST,LUCKY_CHARM,staff,EPIC?NORMAL,0,,tier 1 Luyện Khí,,critical-strike-chance=2.5
+CATALYST,WARRIOR_AMULET,staff,EPIC,0,,tier 1 Luyện Khí,damage-reduction 5 > 2,damage-reduction=5
+CATALYST,FORGOTTEN_IDOL,staff,EPIC,19,,tier 1 Luyện Khí,dmg% 39.55 > 18,dmg%=39.55; weapon-damage=39.55
+CATALYST,FIRE_TOTEM,staff,RARE,10,,tier 1 Luyện Khí,,
+CATALYST,ENCHANTED_SHULKER_SHELL,staff,RARE,5,,tier 1 Luyện Khí,,
+CATALYST,PERFECT_ENDER_PEARL,staff,RARE,5,,tier 1 Luyện Khí,,
+CATALYST,POWER_CRYSTAL,staff,RARE,5,,tier 1 Luyện Khí,magic-damage-reduction 100 > 4.25; dmg% 52.65 > 15.3,dmg%=52.65; knockback-resistance=1; magic-damage=52.65; magic-damage-reduction=100
+CATALYST,LUCK_CHARM,staff,RARE,5,,tier 1 Luyện Khí,,
+CATALYST,THIN_TRANSPARENT_GLOVES,staff,RARE,0,,tier 6 Phản Hư,dmg% 122 > 15.3,attack-damage=18.3; dmg%=122; magic-damage=122
+CATALYST,ICE_GOLEM_HEART,staff,EPIC,0,,tier 1 Luyện Khí,,dmg%=18.3; magic-damage=18.3
+CATALYST,SHRINKIFIKATOR,staff,EPIC,0,,tier 1 Luyện Khí,,
+CROSSBOW,MEDIEVAL_CROSSBOW,bow,UNCOMMON,0,,tier 4 Nguyên Anh,dmg% 42 > 10.5,attack-damage=9.9; dmg%=42; projectile-damage=24; weapon-damage=18
+CROSSBOW,HANDGUN,bow,RARE,20,,tier 7 Độ Kiếp,dmg% 18.63 > 12.75,attack-damage=36.6; attack-speed=1.4; dmg%=18.63; weapon-damage=18.63
+DAGGER,STEEL_DAGGER,dagger,COMMON,5,,tier 4 Nguyên Anh,movement-speed 0.02 > 0.01; critical-strike-chance 59.4 > 8.25; dmg% 19.77 > 8.25,attack-damage=4.99; attack-speed=1.99; critical-strike-chance=59.4; dmg%=19.77; movement-speed=0.02; pvp-damage=19.77
+DAGGER,DRACULA_DAGGER,dagger,RARE,15,,tier 4 Nguyên Anh,critical-strike-chance 15 > 12.75,attack-damage=7.95; attack-speed=1.7; critical-strike-chance=15
+DAGGER,VERY_SHARP_DAGGER,dagger,RARE,12,,tier 5 Hóa Thần,critical-strike-chance 37.64 > 12.75; critical-strike-power 97.3 > 25.5; movement-speed 0.02 > 0.01; dmg% 72.54 > 12.75,attack-damage=14.22; attack-speed=1.9; critical-strike-chance=37.64; critical-strike-power=97.3; dmg%=72.54; movement-speed=0.02; physical-damage=49.92; weapon-damage=22.62
+DAGGER,POISONOUS_DAGGER,dagger,LEGENDARY,32,,tier 7 Độ Kiếp,critical-strike-chance 30.06 > 17.25; critical-strike-power 50.6 > 34.5; dmg% 45.55 > 17.25,attack-damage=33.5; attack-speed=1.75; critical-strike-chance=30.06; critical-strike-power=50.6; dmg%=45.55; magic-damage=14.4; pvp-damage=19.15; weapon-damage=12
+DAGGER,SNEAKY_DAGGER,dagger,UNCOMMON,5,,tier 6 Phản Hư,,attack-damage=13.42; attack-speed=0.9; critical-strike-chance=9.97; critical-strike-power=21.53
+DAGGER,BANDIT_DAGGER,dagger,COMMON,1,,tier 6 Phản Hư,movement-speed 0.03 > 0.01,attack-damage=13.42; critical-strike-chance=6; movement-speed=0.03
+DAGGER,SHADOWROGUE_DAGGER,dagger,UNCOMMON,15,,tier 8 Đại Thừa,critical-strike-chance 12 > 10.5; critical-strike-power 25 > 21,attack-damage=31.72; critical-strike-chance=12; critical-strike-power=25
+DAGGER,VENOM_DAGGER,dagger,RARE,30,,tier 9 Chân Tiên,critical-strike-chance 20 > 12.75; critical-strike-power 45 > 25.5,attack-damage=63.44; critical-strike-chance=20; critical-strike-power=45
+DAGGER,NIGHTSHADE_DAGGER,dagger,EPIC,45,,tier 10 Kim Tiên,critical-strike-chance 30 > 15; critical-strike-power 75 > 30,attack-damage=110; critical-strike-chance=30; critical-strike-power=75
+DAGGER,BLOODSHADE_KATANA,dagger,LEGENDARY,65,,tier 11 Thái Ất Chân Tiên,critical-strike-chance 40 > 17.25; critical-strike-power 130 > 34.5,attack-damage=189; critical-strike-chance=40; critical-strike-power=130
+DAGGER,ABYSSAL_DAGGER,dagger,MYTHIC,85,,tier 12 Đại La Kim Tiên,critical-strike-chance 60 > 19.5; critical-strike-power 240 > 39,attack-damage=336; critical-strike-chance=60; critical-strike-power=240
+GAUNTLET,FIGHTING_GAUNTLETS,gloves,RARE,15,,tier 9 Chân Tiên,critical-strike-chance 15 > 3.4; dmg% 53.96 > 1.7,attack-damage=5.78; critical-strike-chance=15; dmg%=53.96; physical-damage=13.08; pve-damage=17.64; pvp-damage=23.24
+GAUNTLET,RECRUIT_GAUNTLET,gloves,COMMON,1,,tier 8 Đại Thừa,,defense=2; max-health=10
+GAUNTLET,ACOLYTE_GAUNTLET,gloves,COMMON,1,,tier 8 Đại Thừa,,defense=2; max-health=14
+GAUNTLET,IRONGUARD_GAUNTLET,gloves,UNCOMMON,15,,tier 9 Chân Tiên,,defense=4; max-health=22
+GAUNTLET,CRUSADER_GAUNTLET,gloves,UNCOMMON,15,,tier 10 Kim Tiên,,defense=6; max-health=30
+GAUNTLET,BERSERKER_GAUNTLET,gloves,RARE,30,,tier 10 Kim Tiên,,defense=8; max-health=45
+GAUNTLET,RADIANT_GAUNTLET,gloves,RARE,30,,tier 11 Thái Ất Chân Tiên,,defense=12; max-health=60
+GAUNTLET,DRAGONSCALE_GAUNTLET,gloves,EPIC,45,,tier 12 Đại La Kim Tiên,,defense=16; max-health=80
+GAUNTLET,TEMPLAR_GAUNTLET,gloves,EPIC,45,,tier 12 Đại La Kim Tiên,,defense=21; max-health=105
+GAUNTLET,WARLORD_GAUNTLET,gloves,LEGENDARY,65,,tier 13 Thiên Tiên,,defense=28; max-health=138
+GAUNTLET,SERAPH_GAUNTLET,gloves,LEGENDARY,65,,tier 13 Thiên Tiên,,defense=36; max-health=188
+GAUNTLET,GENESIS_GAUNTLET,gloves,MYTHIC,85,,tier 14 Tiên Tôn,,defense=48; max-health=238
+GAUNTLET,ETERNAL_GAUNTLET,gloves,MYTHIC,85,,tier 15 Tiên Vương,,defense=63; max-health=338
+GREATAXE,BARBARIAN_AXE,weapon_2h,LEGENDARY,70,,tier 7 Độ Kiếp,critical-strike-chance 36 > 9.2; critical-strike-power 62.4 > 28.75; dmg% 159 > 20.7,attack-damage=58.8; attack-speed=0.9; critical-strike-chance=36; critical-strike-power=62.4; dmg%=159; knockback-resistance=1; physical-damage=30; pvp-damage=25; weapon-damage=104
+GREATHAMMER,UNRELIABLE_HAMMER,weapon_2h,UNCOMMON,10,,tier 5 Hóa Thần,critical-strike-chance 13.08 > 5.6,attack-damage=17.76; attack-speed=1.4; critical-strike-chance=13.08; critical-strike-power=10.9
+GREATSTAFF,STIFF_GREATSTAFF,staff,COMMON,6,,tier 6 Phản Hư,block-rating 5 > 2.75,attack-damage=11.88; attack-speed=0.9; block-rating=5
+GREATSWORD,HARDENED_STEEL_CLAYMORE,weapon_2h,RARE,13,,tier 1 Luyện Khí,critical-strike-chance 12 > 6.8; critical-strike-power 24 > 21.25,attack-damage=5.94; attack-speed=1.39; critical-strike-chance=12; critical-strike-power=24
+GREATSWORD,CANDY_CANE_SWORD,weapon_2h,EPIC,0,,tier 1 Luyện Khí,critical-strike-chance 20 > 8; critical-strike-power 60 > 25,attack-damage=9.76; attack-speed=1.8; critical-strike-chance=20; critical-strike-power=60
+GREATSWORD,MOLTEN_BLADE,weapon_2h,EPIC,0,,tier 3 Kết Đan,dmg% 36.6 > 18,attack-damage=13.42; attack-speed=1.3; dmg%=36.6; magic-damage=36.6
+GREATSWORD,TWO_HANDED_STEEL_SWORD,weapon_2h,UNCOMMON,2,,tier 3 Kết Đan,critical-strike-chance 9.77 > 5.6; critical-strike-power 209 > 17.5,attack-damage=9.77; attack-speed=0.91; critical-strike-chance=9.77; critical-strike-power=209
+GREATSWORD,EARTHLY_GREATSWORD,weapon_2h,EPIC,30,,tier 6 Phản Hư,critical-strike-chance 13 > 8; critical-strike-power 63 > 25,attack-damage=42; attack-speed=1.45; critical-strike-chance=13; critical-strike-power=63
+HALBERD,DOUBLE_OR_NOTHING,weapon_2h,EPIC,10,,tier 1 Luyện Khí,critical-strike-power 901 > 25; critical-strike-chance 52 > 8,attack-damage=1.49; attack-speed=1.1; critical-strike-chance=52; critical-strike-power=901; dmg%=12; pvp-damage=12
+HALBERD,BRAVE_HALBERD,weapon_2h,RARE,0,,tier 4 Nguyên Anh,critical-strike-chance 24 > 6.8; critical-strike-power 42 > 21.25; dmg% 50 > 15.3,attack-damage=16.8; attack-speed=1.55; critical-strike-chance=24; critical-strike-power=42; dmg%=50; pvp-damage=25; weapon-damage=25
+HAMMER,SANTAMMER,weapon_1h,EPIC,15,,tier 4 Nguyên Anh,,attack-damage=11.83; attack-speed=0.6; critical-strike-power=10
+HAMMER,THOR_HAMMER,weapon_1h,MYTHIC,60,,tier 9 Chân Tiên,dmg% 25.2 > 19.5,attack-damage=107; attack-speed=1.4; dmg%=25.2; magic-damage=25.2
+HAMMER,HEAVY_HAMMER,weapon_1h,RARE,10,,tier 8 Đại Thừa,critical-strike-chance 13.8 > 8.5; critical-strike-power 25.8 > 17,attack-damage=43.8; critical-strike-chance=13.8; critical-strike-power=25.8
+HAMMER,ACOLYTE_HAMMER,weapon_1h,COMMON,1,,tier 6 Phản Hư,damage-reduction 3 > 1.1,attack-damage=15.86; damage-reduction=3; dmg%=7.32; magic-damage=7.32
+HAMMER,CRUSADER_HAMMER,weapon_1h,UNCOMMON,15,,tier 14 Tiên Tôn,dmg% 19.52 > 10.5,attack-damage=35.38; dmg%=19.52; magic-damage=19.52; max-health=80
+HAMMER,RADIANT_HAMMER,weapon_1h,RARE,30,,tier 9 Chân Tiên,damage-reduction 12 > 1.7; dmg% 42.7 > 12.75,attack-damage=68.32; damage-reduction=12; dmg%=42.7; magic-damage=42.7
+HAMMER,TEMPLAR_HAMMER,weapon_1h,EPIC,45,,tier 9 Chân Tiên,damage-reduction 20 > 2; dmg% 79.3 > 15,attack-damage=117; damage-reduction=20; dmg%=79.3; magic-damage=79.3
+HAMMER,SERAPH_HAMMER,weapon_1h,LEGENDARY,65,,tier 10 Kim Tiên,damage-reduction 30 > 2.3; dmg% 134 > 17.25,attack-damage=201; damage-reduction=30; dmg%=134; magic-damage=134
+HAMMER,ETERNAL_HAMMER,weapon_1h,MYTHIC,85,,tier 12 Đại La Kim Tiên,damage-reduction 45 > 2.6; dmg% 244 > 19.5,attack-damage=348; damage-reduction=45; dmg%=244; magic-damage=244
+KATANA,FLOWING_KATANA,weapon_1h,RARE,4,,tier 4 Nguyên Anh,critical-strike-chance 22.2 > 8.5; critical-strike-power 66.3 > 17; parry-rating 13.02 > 4.25; movement-speed 0.04 > 0.01,attack-damage=10.25; attack-speed=1.6; critical-strike-chance=22.2; critical-strike-power=66.3; dmg%=8.48; movement-speed=0.04; parry-rating=13.02; weapon-damage=8.48
+KATANA,MASTER_KATANA,weapon_1h,EPIC,20,,tier 6 Phản Hư,critical-strike-chance 30 > 10; critical-strike-power 38.4 > 20; dmg% 39.4 > 15,attack-damage=26.4; critical-strike-chance=30; critical-strike-power=38.4; dmg%=39.4; pvp-damage=25; weapon-damage=14.4
+LANCE,FIRE_GREATLANCE,weapon_2h,EPIC,30,,tier 3 Kết Đan,,attack-damage=14.94; attack-speed=1.1
+LONG_SWORD,DUAL_LONGSWORD,weapon_1h,EPIC,45,,tier 7 Độ Kiếp,critical-strike-power 23.4 > 20; parry-rating 30 > 5,armor=2; attack-damage=34.2; attack-speed=1.5; critical-strike-chance=10; critical-strike-power=23.4; dmg%=10; parry-rating=30; weapon-damage=10
+MUSKET,MAKESHIFT_MUSKET,bow,RARE,8,,tier 4 Nguyên Anh,critical-strike-chance 20.02 > 8.5; critical-strike-power 52.52 > 17; dmg% 125 > 12.75,attack-damage=15.36; attack-speed=1.4; critical-strike-chance=20.02; critical-strike-power=52.52; dmg%=125; pve-damage=100; weapon-damage=24.96
+MUSKET,SNIPER_RIFLE,bow,EPIC,35,,tier 7 Độ Kiếp,critical-strike-chance 39 > 10; critical-strike-power 78 > 20; dmg% 27.02 > 15,attack-damage=42.3; attack-speed=0.9; critical-strike-chance=39; critical-strike-power=78; dmg%=27.02; projectile-damage=14.1; weapon-damage=12.93
+OFF_CATALYST,SCOPE,offhand,RARE,10,,tier 1 Luyện Khí,critical-strike-power 14.7 > 4.25; dmg% 68.9 > 1.7,critical-strike-power=14.7; dmg%=68.9; projectile-damage=40.3; pve-damage=14.3; pvp-damage=14.3
+OFF_CATALYST,QUICKCASTER_CATALYST,offhand,RARE,5,,tier 3 Kết Đan,cooldown-reduction 25 > 2.55; dmg% 25 > 1.7,cooldown-reduction=25; dmg%=25; magic-damage=10; max-mana=5; skill-damage=15
+OFF_CATALYST,CHARM_OF_LEVITATION,offhand,RARE,0,,tier 1 Luyện Khí,,
+ORNAMENT,BOOK_OF_STRENGTH,artifact,RARE,15,,tier 1 Luyện Khí,damage-reduction 5 > 1.7; dmg% 45 > 0,damage-reduction=5; dmg%=45; magic-damage=10; physical-damage=10; projectile-damage=15; weapon-damage=10
+RING,RING_OF_LIFE,ring,EPIC,0,,tier 4 Nguyên Anh,,max-health=10
+RING,RECRUIT_RING,ring,COMMON,1,,tier 6 Phản Hư,,critical-strike-chance=1.5; max-health=8
+RING,NOVICE_RING,ring,COMMON,1,,tier 4 Nguyên Anh,dmg% 4 > 1.65,dmg%=4; magic-damage=4; max-health=5
+RING,SCOUT_RING,ring,COMMON,1,,tier 5 Hóa Thần,movement-speed 0.01 > 0.01; dmg% 5 > 1.65,dmg%=5; max-health=6; movement-speed=0.01; projectile-damage=5
+RING,BANDIT_RING,ring,COMMON,1,,tier 5 Hóa Thần,critical-strike-chance 3 > 2.2; movement-speed 0.01 > 0.01,critical-strike-chance=3; max-health=6; movement-speed=0.01
+RING,ACOLYTE_RING,ring,COMMON,1,,tier 6 Phản Hư,damage-reduction 1.5 > 1.1; dmg% 3 > 1.65,damage-reduction=1.5; dmg%=3; magic-damage=3; max-health=11
+RING,IRONGUARD_RING,ring,UNCOMMON,15,,tier 7 Độ Kiếp,damage-reduction 2.5 > 1.4; dmg% 6 > 2.1,damage-reduction=2.5; dmg%=6; max-health=18; physical-damage=6
+RING,SCHOLAR_RING,ring,UNCOMMON,15,,tier 6 Phản Hư,dmg% 10 > 2.1,dmg%=10; magic-damage=10; max-health=12
+RING,WINDRUNNER_RING,ring,UNCOMMON,15,,tier 6 Phản Hư,critical-strike-chance 4 > 2.8; dmg% 11 > 2.1,critical-strike-chance=4; dmg%=11; max-health=14; projectile-damage=11
+RING,SHADOWROGUE_RING,ring,UNCOMMON,15,,tier 6 Phản Hư,critical-strike-chance 6 > 2.8; critical-strike-power 12.5 > 5.6,critical-strike-chance=6; critical-strike-power=12.5; max-health=13
+RING,CRUSADER_RING,ring,UNCOMMON,15,,tier 9 Chân Tiên,dmg% 8 > 2.1,dmg%=8; magic-damage=8; max-health=40
+RING,BERSERKER_RING,ring,RARE,30,,tier 8 Đại Thừa,lifesteal 2.5 > 0.85; dmg% 15 > 2.55,dmg%=15; lifesteal=2.5; max-health=36; physical-damage=15
+RING,FROST_RING,ring,RARE,30,,tier 7 Độ Kiếp,cooldown-reduction 6 > 2.55; dmg% 21 > 2.55,cooldown-reduction=6; dmg%=21; magic-damage=21; max-health=24
+RING,HAWKEYE_RING,ring,RARE,30,,tier 8 Đại Thừa,critical-strike-chance 7.5 > 3.4; dmg% 22.5 > 2.55,critical-strike-chance=7.5; dmg%=22.5; max-health=28; projectile-damage=22.5
+RING,VENOM_RING,ring,RARE,30,,tier 8 Đại Thừa,critical-strike-chance 10 > 3.4; critical-strike-power 22.5 > 6.8,critical-strike-chance=10; critical-strike-power=22.5; max-health=26
+RING,RADIANT_RING,ring,RARE,30,,tier 9 Chân Tiên,damage-reduction 6 > 1.7; dmg% 17.5 > 2.55,damage-reduction=6; dmg%=17.5; magic-damage=17.5; max-health=48
+RING,DRAGONSCALE_RING,ring,EPIC,45,,tier 9 Chân Tiên,damage-reduction 7.5 > 2; dmg% 27.5 > 3,damage-reduction=7.5; dmg%=27.5; max-health=64; physical-damage=27.5
+RING,INFERNO_RING,ring,EPIC,45,,tier 8 Đại Thừa,dmg% 40 > 3,dmg%=40; magic-damage=40; max-health=44
+RING,TEMPEST_RING,ring,EPIC,45,,tier 9 Chân Tiên,critical-strike-chance 11 > 4; dmg% 42.5 > 3,critical-strike-chance=11; dmg%=42.5; max-health=50; projectile-damage=42.5
+RING,NIGHTSHADE_RING,ring,EPIC,45,,tier 9 Chân Tiên,critical-strike-chance 15 > 4; critical-strike-power 37.5 > 8,critical-strike-chance=15; critical-strike-power=37.5; max-health=46
+RING,TEMPLAR_RING,ring,EPIC,45,,tier 10 Kim Tiên,damage-reduction 10 > 2; dmg% 32.5 > 3,damage-reduction=10; dmg%=32.5; magic-damage=32.5; max-health=84
+RING,WARLORD_RING,ring,LEGENDARY,65,,tier 10 Kim Tiên,lifesteal 5 > 1.15; dmg% 47.5 > 3.45,dmg%=47.5; lifesteal=5; max-health=110; physical-damage=47.5
+RING,ASTRAL_RING,ring,LEGENDARY,65,,tier 9 Chân Tiên,cooldown-reduction 15 > 3.45; dmg% 70 > 3.45,cooldown-reduction=15; dmg%=70; magic-damage=70; max-health=76
+RING,THUNDERLORD_RING,ring,LEGENDARY,65,,tier 10 Kim Tiên,critical-strike-chance 16 > 4.6; dmg% 72.5 > 3.45,critical-strike-chance=16; dmg%=72.5; max-health=84; projectile-damage=72.5
+RING,BLOODSHADE_RING,ring,LEGENDARY,65,,tier 9 Chân Tiên,critical-strike-chance 20 > 4.6; critical-strike-power 65 > 9.2,critical-strike-chance=20; critical-strike-power=65; max-health=80
+RING,SERAPH_RING,ring,LEGENDARY,65,,tier 11 Thái Ất Chân Tiên,damage-reduction 15 > 2.3; dmg% 55 > 3.45,damage-reduction=15; dmg%=55; magic-damage=55; max-health=150
+RING,GENESIS_RING,ring,MYTHIC,85,,tier 11 Thái Ất Chân Tiên,lifesteal 9 > 1.3; dmg% 90 > 3.9,dmg%=90; lifesteal=9; max-health=190; physical-damage=90
+RING,CHAOS_RING,ring,MYTHIC,85,,tier 10 Kim Tiên,cooldown-reduction 22.5 > 3.9; dmg% 130 > 3.9,cooldown-reduction=22.5; dmg%=130; magic-damage=130; max-health=136
+RING,NEBULA_RING,ring,MYTHIC,85,,tier 11 Thái Ất Chân Tiên,critical-strike-chance 25 > 5.2; dmg% 135 > 3.9,critical-strike-chance=25; dmg%=135; max-health=144; projectile-damage=135
+RING,ABYSSAL_RING,ring,MYTHIC,85,,tier 10 Kim Tiên,critical-strike-chance 30 > 5.2; critical-strike-power 120 > 10.4,critical-strike-chance=30; critical-strike-power=120; max-health=140
+RING,ETERNAL_RING,ring,MYTHIC,85,,tier 12 Đại La Kim Tiên,damage-reduction 22.5 > 2.6; dmg% 100 > 3.9,damage-reduction=22.5; dmg%=100; magic-damage=100; max-health=270
+SHIELD,PALADIN_SHIELD,offhand,RARE,25,,tier 10 Kim Tiên,armor-toughness 3 > 2.55; block-rating 23.98 > 8.5,armor=6; armor-toughness=3; attack-damage=8.7; attack-speed=1.6; block-rating=23.98
+SHIELD,MAGICAL_SHIELD,offhand,RARE,5,,tier 1 Luyện Khí,,block-rating=5
+SHIELD,ABSORBING_SHIELD,offhand,EPIC,15,,tier 1 Luyện Khí,damage-reduction 59.4 > 3,damage-reduction=59.4
+SHIELD,OBSIDIAN_SHIELD,offhand,UNCOMMON,0,,tier 10 Kim Tiên,block-rating 23.8 > 7; physical-damage-reduction 26 > 3.5,attack-damage=7.08; block-rating=23.8; defense=12; physical-damage-reduction=26
+SHIELD,SUPREME_SHIELD,offhand,LEGENDARY,0,,tier 13 Thiên Tiên,block-rating 72 > 11.5; pve-damage-reduction 39 > 5.75,armor=8; armor-toughness=2; attack-damage=30; block-rating=72; pve-damage-reduction=39
+SOULWEAVER,SOULWEAVER_SCYTHE,weapon_2h,EPIC,0,,tier 1 Luyện Khí,,
+SPEAR,SHARP_SPEAR,weapon_2h,UNCOMMON,5,,tier 3 Kết Đan,critical-strike-chance 7.5 > 5.6,attack-damage=10.45; attack-speed=1.7; critical-strike-chance=7.5; critical-strike-power=18.3
+SPEAR,WARRIOR_SPEAR,weapon_2h,EPIC,20,,tier 1 Luyện Khí,dmg% 1000 > 18,attack-damage=2.44; attack-speed=1.5; critical-strike-chance=7.2; critical-strike-power=25.2; dmg%=1000; projectile-damage=1000
+STAFF,EARTH_STAFF,staff,EPIC,30,,tier 5 Hóa Thần,critical-strike-chance 18 > 8; critical-strike-power 49 > 20,attack-damage=18.02; attack-speed=0.4; critical-strike-chance=18; critical-strike-power=49; movement-speed=0.01
+STAFF,LIGHTNING_STAFF,staff,EPIC,3,,tier 4 Nguyên Anh,,attack-damage=11.7; attack-speed=0.48
+STAFF,BONE_STAFF,staff,COMMON,3,,tier 4 Nguyên Anh,,attack-damage=5.85; attack-speed=0.4; dmg%=8.4; magic-damage=8.4
+STAFF,MANA_STAFF,staff,RARE,15,,tier 5 Hóa Thần,critical-strike-chance 17.85 > 6.8; critical-strike-power 35.7 > 17; magic-damage-reduction 18.9 > 4.25,attack-damage=15.05; attack-speed=0.7; critical-strike-chance=17.85; critical-strike-power=35.7; dmg%=13.05; magic-damage=13.05; magic-damage-reduction=18.9
+STAFF,VOID_STAFF,staff,LEGENDARY,40,,tier 6 Phản Hư,critical-strike-chance 16.8 > 9.2; critical-strike-power 28.8 > 23; dmg% 48.8 > 20.7,attack-damage=30.5; attack-speed=1.5; critical-strike-chance=16.8; critical-strike-power=28.8; dmg%=48.8; magic-damage=48.8
+STAFF,NOVICE_STAFF,staff,COMMON,1,,tier 7 Độ Kiếp,,attack-damage=18.3; dmg%=9.76; magic-damage=9.76
+STAFF,SCHOLAR_STAFF,staff,UNCOMMON,15,,tier 8 Đại Thừa,dmg% 24.4 > 12.6,attack-damage=39.04; dmg%=24.4; magic-damage=24.4
+STAFF,FROST_STAFF,staff,RARE,30,,tier 9 Chân Tiên,cooldown-reduction 12 > 4.25; dmg% 51.24 > 15.3,attack-damage=75.64; cooldown-reduction=12; dmg%=51.24; magic-damage=51.24
+STAFF,INFERNO_STAFF,staff,EPIC,45,,tier 10 Kim Tiên,dmg% 97.6 > 18,attack-damage=128; dmg%=97.6; magic-damage=97.6
+STAFF,ASTRAL_STAFF,staff,LEGENDARY,65,,tier 11 Thái Ất Chân Tiên,cooldown-reduction 30 > 5.75; dmg% 171 > 20.7,attack-damage=220; cooldown-reduction=30; dmg%=171; magic-damage=171
+STAFF,CHAOS_STAFF,staff,MYTHIC,85,,tier 12 Đại La Kim Tiên,cooldown-reduction 45 > 6.5; dmg% 317 > 23.4,attack-damage=378; cooldown-reduction=45; dmg%=317; magic-damage=317
+SWORD,LONG_SWORD,weapon_1h,EPIC,0,,tier 3 Kết Đan,,attack-damage=7.8; attack-speed=1.6
+SWORD,CUTLASS,weapon_1h,COMMON,3,,tier 4 Nguyên Anh,,attack-damage=7.91; attack-speed=1.78
+SWORD,FALCON_BLADE,weapon_1h,EPIC,10,,tier 3 Kết Đan,critical-strike-chance 68.4 > 10,attack-damage=8.88; attack-speed=1.98; critical-strike-chance=68.4
+SWORD,KATANA,weapon_1h,RARE,0,,tier 3 Kết Đan,movement-speed 0.02 > 0.01; critical-strike-chance 10 > 8.5,attack-damage=7; attack-speed=2; critical-strike-chance=10; movement-speed=0.02
+SWORD,SOULSTEALER,weapon_1h,EPIC,10,,tier 9 Chân Tiên,critical-strike-chance 30 > 10,attack-damage=113; attack-speed=1.7; critical-strike-chance=30; max-health=2
+SWORD,STEEL_SWORD,weapon_1h,EPIC,6,,tier 1 Luyện Khí,,attack-damage=6.96; attack-speed=1.66
+SWORD,SILVER_SWORD,weapon_1h,EPIC,4,,tier 1 Luyện Khí,,attack-damage=6; attack-speed=1.6
+SWORD,AMETHYST_SWORD,weapon_1h,LEGENDARY,50,,tier 7 Độ Kiếp,critical-strike-power 26 > 23; parry-rating 12 > 5.75; dmg% 104 > 17.25,attack-damage=39.1; attack-speed=1.6; critical-strike-chance=5.2; critical-strike-power=26; dmg%=104; magic-damage=84.38; parry-rating=12; weapon-damage=19.72
+SWORD,FROZEN_BLADE,weapon_2h,EPIC?MYTHICAL,70,,tier 8 Đại Thừa,critical-strike-chance 11.9 > 8; critical-strike-power 40 > 25; parry-rating 42 > 5; dmg% 81.25 > 18,attack-damage=96.6; attack-speed=1.6; critical-strike-chance=11.9; critical-strike-power=40; dmg%=81.25; magic-damage=35; parry-rating=42; weapon-damage=46.25
+SWORD,OMNIELEMENTAL_SWORD,weapon_1h,EPIC?VERY_RARE,34,,tier 7 Độ Kiếp,dmg% 83.63 > 15,attack-damage=40.9; attack-speed=1.6; dmg%=83.63; magic-damage=83.63
+SWORD,YANISDARK_SWORD,weapon_1h,RARE,10,,tier 4 Nguyên Anh,dmg% 25 > 12.75,attack-damage=12; attack-speed=1.6; critical-strike-chance=7.2; critical-strike-power=7.2; dmg%=25; magic-damage=25
+SWORD,TOOLTIP_COPPER_SWORD,weapon_1h,EPIC,0,,tier 3 Kết Đan,,attack-damage=10; attack-speed=1.6
+SWORD,TOOLTIP_SILVER_SWORD,weapon_1h,EPIC,0,,tier 3 Kết Đan,,attack-damage=10; attack-speed=1.6
+SWORD,TOOLTIP_GOLD_SWORD,weapon_1h,EPIC,0,,tier 3 Kết Đan,,attack-damage=10; attack-speed=1.6
+TALISMAN,THUNDER_BLESSING,staff,EPIC,0,,tier 1 Luyện Khí,dmg% 60 > 18,attack-damage=3; dmg%=60; skill-damage=50; weapon-damage=10
+TALISMAN,SCOUT_TALISMAN,staff,COMMON,1,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01; critical-strike-chance 5 > 4.4,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,BANDIT_TALISMAN,staff,COMMON,1,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01; critical-strike-chance 5 > 4.4,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,WINDRUNNER_TALISMAN,staff,UNCOMMON,15,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,SHADOWROGUE_TALISMAN,staff,UNCOMMON,15,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,HAWKEYE_TALISMAN,staff,RARE,30,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,VENOM_TALISMAN,staff,RARE,30,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,TEMPEST_TALISMAN,staff,EPIC,45,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,NIGHTSHADE_TALISMAN,staff,EPIC,45,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,THUNDERLORD_TALISMAN,staff,LEGENDARY,65,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,BLOODSHADE_TALISMAN,staff,LEGENDARY,65,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,NEBULA_TALISMAN,staff,MYTHIC,85,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+TALISMAN,ABYSSAL_TALISMAN,staff,MYTHIC,85,,tier 1 Luyện Khí,movement-speed 0.05 > 0.01,critical-strike-chance=5; movement-speed=0.05
+THRUSTING_SWORD,SKILLED_SWORD,dagger,EPIC,14,,tier 6 Phản Hư,dodge-rating 15 > 5; parry-rating 40 > 5; cooldown-reduction 20 > 3; critical-strike-chance 70 > 15; critical-strike-power 61.68 > 30,attack-damage=20.74; attack-speed=1.65; cooldown-reduction=20; critical-strike-chance=70; critical-strike-power=61.68; dodge-rating=15; parry-rating=40
+TOME,AMPLIFICATION_TOME,staff,EPIC,9,,tier 1 Luyện Khí,dmg% 90.1 > 18,dmg%=90.1; magic-damage=90.1
+TOME,WYVERN_FEATHER,staff,EPIC,0,,tier 1 Luyện Khí,,
+TOME,WYVERN_SOUL,staff,EPIC,0,,tier 1 Luyện Khí,,
+TOME,TOME_OF_ACCURACY,staff,EPIC,0,,tier 1 Luyện Khí,critical-strike-power 29.7 > 20; critical-strike-chance 9.38 > 8,critical-strike-chance=9.38; critical-strike-power=29.7
+TOME,NAUGHTY_SPELL_BOOK,staff,EPIC,20,,tier 1 Luyện Khí,,
+TOME,CELESTIAL_TOME,staff,EPIC,0,,tier 1 Luyện Khí,,
+TOME,OMNIELEMENTAL_TOME,staff,EPIC,30,,tier 1 Luyện Khí,dmg% 44.85 > 18,dmg%=44.85; magic-damage=44.85
+TOME,NOVICE_TOME,staff,COMMON,1,,tier 1 Luyện Khí,,dmg%=7.32; magic-damage=7.32; max-mana=5
+TOME,SCHOLAR_TOME,staff,UNCOMMON,15,,tier 11 Thái Ất Chân Tiên,dmg% 15.86 > 12.6,dmg%=15.86; magic-damage=15.86; max-mana=75
+TOME,FROST_TOME,staff,RARE,30,,above tier 16,dmg% 30.5 > 15.3,dmg%=30.5; magic-damage=30.5; max-mana=150
+TOME,INFERNO_TOME,staff,EPIC,45,,above tier 16,dmg% 51.24 > 18,dmg%=51.24; magic-damage=51.24; max-mana=225
+TOME,ASTRAL_TOME,staff,LEGENDARY,65,,above tier 16,dmg% 87.84 > 20.7,dmg%=87.84; magic-damage=87.84; max-mana=325
+TOME,CHAOS_TOME,staff,MYTHIC,85,,above tier 16,dmg% 151 > 23.4,dmg%=151; magic-damage=151; max-mana=425
+WAND,OAK_WAND,staff,EPIC,1,,tier 1 Luyện Khí,critical-strike-chance 9.9 > 8,attack-damage=4.55; attack-speed=1.29; critical-strike-chance=9.9
+WAND,BLAZE_WAND,staff,LEGENDARY,38,,tier 4 Nguyên Anh,dmg% 63.8 > 20.7,attack-damage=15.52; attack-speed=1.5; critical-strike-chance=6.52; critical-strike-power=13.62; dmg%=63.8; undead-damage=63.8
+WAND,COSMOS_WAND,staff,EPIC,14,,tier 3 Kết Đan,critical-strike-chance 12.95 > 8; dmg% 41.65 > 18,attack-damage=7.52; attack-speed=1.9; critical-strike-chance=12.95; critical-strike-power=7.91; dmg%=41.65; magic-damage=41.65
+WAND,SPELLCASTER_WAND,staff,UNCOMMON,1,,tier 4 Nguyên Anh,critical-strike-chance 6.9 > 5.6; dmg% 16.91 > 12.6,attack-damage=7.32; attack-speed=1.4; critical-strike-chance=6.9; critical-strike-power=13.8; dmg%=16.91; magic-damage=16.91
+WHIP,WIND_WHIP,weapon_1h,RARE,10,,tier 5 Hóa Thần,critical-strike-chance 12 > 8.5; critical-strike-power 31.2 > 17,attack-damage=14.4; attack-speed=1.7; critical-strike-chance=12; critical-strike-power=31.2; dmg%=10; weapon-damage=10

@@ -1,0 +1,1720 @@
+# Trần chỉ số của MỘT món đồ, phẩm EPIC (Địa). Phẩm khác: nhân rarity-multiplier. Sinh bởi balance_tools/build_balance.py
+rarity-multiplier:
+  COMMON: 0.55
+  UNCOMMON: 0.7
+  RARE: 0.85
+  EPIC: 1.0
+  LEGENDARY: 1.15
+  MYTHIC: 1.3
+  LIMITED: 1.4
+loadout-cap-epic:
+  dmg%: 40
+  critical-strike-chance: 30
+  critical-strike-power: 60
+  damage-reduction: 15
+  lifesteal: 5
+  dodge-rating: 15
+  block-rating: 15
+  parry-rating: 15
+  movement-speed: 0.03
+  cooldown-reduction: 20
+tiers:
+  1:
+    name: Luyện Khí
+    realms:
+    - luyen_khi
+    A: 14.0
+    H: 57.0
+    linh-luc: 145.0
+    epic:
+      weapon_1h:
+        attack-damage: 7.0
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 10.5
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 5.6
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 8.4
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 6.3
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 14.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 1.14
+        defense: 1.96
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 6.84
+        defense: 1.96
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 12.54
+        defense: 3.92
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 9.12
+        defense: 2.8
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 5.7
+        defense: 1.68
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 3.42
+        defense: 0.28
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 5.8
+      amulet:
+        max-health: 4.56
+        defense: 0.42
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 8.7
+      bracelet:
+        max-health: 3.42
+        defense: 0.28
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 4.35
+      gloves:
+        max-health: 3.42
+        defense: 0.42
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 1.14
+        dmg%: 0.0
+        max-mana: 1.45
+  2:
+    name: Trúc Cơ
+    realms:
+    - truc_co_1
+    - truc_co_2
+    - truc_co_3
+    - truc_co_4
+    A: 14.0
+    H: 61.25
+    linh-luc: 235.0
+    epic:
+      weapon_1h:
+        attack-damage: 7.0
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 10.5
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 5.6
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 8.4
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 6.3
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 23.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 1.225
+        defense: 1.96
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 7.35
+        defense: 1.96
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 13.475
+        defense: 3.92
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 9.8
+        defense: 2.8
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 6.125
+        defense: 1.68
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 3.675
+        defense: 0.28
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 9.4
+      amulet:
+        max-health: 4.9
+        defense: 0.42
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 14.1
+      bracelet:
+        max-health: 3.675
+        defense: 0.28
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 7.05
+      gloves:
+        max-health: 3.675
+        defense: 0.42
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 1.225
+        dmg%: 0.0
+        max-mana: 2.35
+  3:
+    name: Kết Đan
+    realms:
+    - ket_dan
+    A: 20.75
+    H: 110.0
+    linh-luc: 325.0
+    epic:
+      weapon_1h:
+        attack-damage: 10.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 15.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 8.3
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 12.45
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 9.338
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 32.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 2.2
+        defense: 2.905
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 13.2
+        defense: 2.905
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 24.2
+        defense: 5.81
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 17.6
+        defense: 4.15
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 11.0
+        defense: 2.49
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 6.6
+        defense: 0.415
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 13.0
+      amulet:
+        max-health: 8.8
+        defense: 0.622
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 19.5
+      bracelet:
+        max-health: 6.6
+        defense: 0.415
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 9.75
+      gloves:
+        max-health: 6.6
+        defense: 0.622
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 2.2
+        dmg%: 0.0
+        max-mana: 3.25
+  4:
+    name: Nguyên Anh
+    realms:
+    - nguyen_anh
+    A: 30.75
+    H: 160.0
+    linh-luc: 415.0
+    epic:
+      weapon_1h:
+        attack-damage: 15.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 23.062
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 12.3
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 18.45
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 13.838
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 41.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 3.2
+        defense: 4.305
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 19.2
+        defense: 4.305
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 35.2
+        defense: 8.61
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 25.6
+        defense: 6.15
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 16.0
+        defense: 3.69
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 9.6
+        defense: 0.615
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 16.6
+      amulet:
+        max-health: 12.8
+        defense: 0.922
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 24.9
+      bracelet:
+        max-health: 9.6
+        defense: 0.615
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 12.45
+      gloves:
+        max-health: 9.6
+        defense: 0.922
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 3.2
+        dmg%: 0.0
+        max-mana: 4.15
+  5:
+    name: Hóa Thần
+    realms:
+    - hoa_than
+    A: 44.75
+    H: 230.0
+    linh-luc: 505.0
+    epic:
+      weapon_1h:
+        attack-damage: 22.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 33.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 17.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 26.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 20.137
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 50.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 4.6
+        defense: 6.265
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 27.6
+        defense: 6.265
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 50.6
+        defense: 12.53
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 36.8
+        defense: 8.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 23.0
+        defense: 5.37
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 13.8
+        defense: 0.895
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 20.2
+      amulet:
+        max-health: 18.4
+        defense: 1.343
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 30.3
+      bracelet:
+        max-health: 13.8
+        defense: 0.895
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 15.15
+      gloves:
+        max-health: 13.8
+        defense: 1.343
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 4.6
+        dmg%: 0.0
+        max-mana: 5.05
+  6:
+    name: Phản Hư
+    realms:
+    - phan_hu
+    A: 64.75
+    H: 330.0
+    linh-luc: 595.0
+    epic:
+      weapon_1h:
+        attack-damage: 32.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 48.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 25.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 38.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 29.137
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 59.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 6.6
+        defense: 9.065
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 39.6
+        defense: 9.065
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 72.6
+        defense: 18.13
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 52.8
+        defense: 12.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 33.0
+        defense: 7.77
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 19.8
+        defense: 1.295
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 23.8
+      amulet:
+        max-health: 26.4
+        defense: 1.942
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 35.7
+      bracelet:
+        max-health: 19.8
+        defense: 1.295
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 17.85
+      gloves:
+        max-health: 19.8
+        defense: 1.942
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 6.6
+        dmg%: 0.0
+        max-mana: 5.95
+  7:
+    name: Độ Kiếp
+    realms:
+    - do_kiep
+    A: 94.75
+    H: 480.0
+    linh-luc: 685.0
+    epic:
+      weapon_1h:
+        attack-damage: 47.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 71.062
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 37.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 56.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 42.638
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 68.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 9.6
+        defense: 13.265
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 57.6
+        defense: 13.265
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 105.6
+        defense: 26.53
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 76.8
+        defense: 18.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 48.0
+        defense: 11.37
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 28.8
+        defense: 1.895
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 27.4
+      amulet:
+        max-health: 38.4
+        defense: 2.842
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 41.1
+      bracelet:
+        max-health: 28.8
+        defense: 1.895
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 20.55
+      gloves:
+        max-health: 28.8
+        defense: 2.842
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 9.6
+        dmg%: 0.0
+        max-mana: 6.85
+  8:
+    name: Đại Thừa
+    realms:
+    - dai_thua
+    A: 144.75
+    H: 730.0
+    linh-luc: 775.0
+    epic:
+      weapon_1h:
+        attack-damage: 72.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 108.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 57.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 86.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 65.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 77.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 14.6
+        defense: 20.265
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 87.6
+        defense: 20.265
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 160.6
+        defense: 40.53
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 116.8
+        defense: 28.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 73.0
+        defense: 17.37
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 43.8
+        defense: 2.895
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 31.0
+      amulet:
+        max-health: 58.4
+        defense: 4.343
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 46.5
+      bracelet:
+        max-health: 43.8
+        defense: 2.895
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 23.25
+      gloves:
+        max-health: 43.8
+        defense: 4.343
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 14.6
+        dmg%: 0.0
+        max-mana: 7.75
+  9:
+    name: Chân Tiên
+    realms:
+    - chan_tien
+    A: 224.75
+    H: 1130.0
+    linh-luc: 865.0
+    epic:
+      weapon_1h:
+        attack-damage: 112.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 168.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 89.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 134.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 101.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 86.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 22.6
+        defense: 31.465
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 135.6
+        defense: 31.465
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 248.6
+        defense: 62.93
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 180.8
+        defense: 44.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 113.0
+        defense: 26.97
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 67.8
+        defense: 4.495
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 34.6
+      amulet:
+        max-health: 90.4
+        defense: 6.742
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 51.9
+      bracelet:
+        max-health: 67.8
+        defense: 4.495
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 25.95
+      gloves:
+        max-health: 67.8
+        defense: 6.742
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 22.6
+        dmg%: 0.0
+        max-mana: 8.65
+  10:
+    name: Kim Tiên
+    realms:
+    - kim_tien
+    A: 344.75
+    H: 1730.0
+    linh-luc: 955.0
+    epic:
+      weapon_1h:
+        attack-damage: 172.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 258.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 137.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 206.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 155.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 95.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 34.6
+        defense: 48.265
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 207.6
+        defense: 48.265
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 380.6
+        defense: 96.53
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 276.8
+        defense: 68.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 173.0
+        defense: 41.37
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 103.8
+        defense: 6.895
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 38.2
+      amulet:
+        max-health: 138.4
+        defense: 10.342
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 57.3
+      bracelet:
+        max-health: 103.8
+        defense: 6.895
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 28.65
+      gloves:
+        max-health: 103.8
+        defense: 10.342
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 34.6
+        dmg%: 0.0
+        max-mana: 9.55
+  11:
+    name: Thái Ất Chân Tiên
+    realms:
+    - thai_at_chan_tien
+    A: 504.75
+    H: 2530.0
+    linh-luc: 1045.0
+    epic:
+      weapon_1h:
+        attack-damage: 252.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 378.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 201.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 302.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 227.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 104.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 50.6
+        defense: 70.665
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 303.6
+        defense: 70.665
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 556.6
+        defense: 141.33
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 404.8
+        defense: 100.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 253.0
+        defense: 60.57
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 151.8
+        defense: 10.095
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 41.8
+      amulet:
+        max-health: 202.4
+        defense: 15.143
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 62.7
+      bracelet:
+        max-health: 151.8
+        defense: 10.095
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 31.35
+      gloves:
+        max-health: 151.8
+        defense: 15.143
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 50.6
+        dmg%: 0.0
+        max-mana: 10.45
+  12:
+    name: Đại La Kim Tiên
+    realms:
+    - dai_la_kim_tien
+    A: 724.75
+    H: 3630.0
+    linh-luc: 1135.0
+    epic:
+      weapon_1h:
+        attack-damage: 362.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 543.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 289.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 434.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 326.137
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 113.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 72.6
+        defense: 101.465
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 435.6
+        defense: 101.465
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 798.6
+        defense: 202.93
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 580.8
+        defense: 144.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 363.0
+        defense: 86.97
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 217.8
+        defense: 14.495
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 45.4
+      amulet:
+        max-health: 290.4
+        defense: 21.742
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 68.1
+      bracelet:
+        max-health: 217.8
+        defense: 14.495
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 34.05
+      gloves:
+        max-health: 217.8
+        defense: 21.742
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 72.6
+        dmg%: 0.0
+        max-mana: 11.35
+  13:
+    name: Thiên Tiên
+    realms:
+    - thien_tien
+    A: 1004.75
+    H: 5030.0
+    linh-luc: 1225.0
+    epic:
+      weapon_1h:
+        attack-damage: 502.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 753.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 401.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 602.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 452.137
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 122.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 100.6
+        defense: 140.665
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 603.6
+        defense: 140.665
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 1106.6
+        defense: 281.33
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 804.8
+        defense: 200.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 503.0
+        defense: 120.57
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 301.8
+        defense: 20.095
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 49.0
+      amulet:
+        max-health: 402.4
+        defense: 30.142
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 73.5
+      bracelet:
+        max-health: 301.8
+        defense: 20.095
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 36.75
+      gloves:
+        max-health: 301.8
+        defense: 30.142
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 100.6
+        dmg%: 0.0
+        max-mana: 12.25
+  14:
+    name: Tiên Tôn
+    realms:
+    - tien_ton
+    A: 1404.75
+    H: 7030.0
+    linh-luc: 1315.0
+    epic:
+      weapon_1h:
+        attack-damage: 702.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 1053.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 561.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 842.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 632.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 131.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 140.6
+        defense: 196.665
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 843.6
+        defense: 196.665
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 1546.6
+        defense: 393.33
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 1124.8
+        defense: 280.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 703.0
+        defense: 168.57
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 421.8
+        defense: 28.095
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 52.6
+      amulet:
+        max-health: 562.4
+        defense: 42.142
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 78.9
+      bracelet:
+        max-health: 421.8
+        defense: 28.095
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 39.45
+      gloves:
+        max-health: 421.8
+        defense: 42.142
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 140.6
+        dmg%: 0.0
+        max-mana: 13.15
+  15:
+    name: Tiên Vương
+    realms:
+    - tien_vuong
+    A: 2004.75
+    H: 10030.0
+    linh-luc: 1405.0
+    epic:
+      weapon_1h:
+        attack-damage: 1002.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 1503.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 801.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 1202.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 902.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 140.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 200.6
+        defense: 280.665
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 1203.6
+        defense: 280.665
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 2206.6
+        defense: 561.33
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 1604.8
+        defense: 400.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 1003.0
+        defense: 240.57
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 601.8
+        defense: 40.095
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 56.2
+      amulet:
+        max-health: 802.4
+        defense: 60.142
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 84.3
+      bracelet:
+        max-health: 601.8
+        defense: 40.095
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 42.15
+      gloves:
+        max-health: 601.8
+        defense: 60.142
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 200.6
+        dmg%: 0.0
+        max-mana: 14.05
+  16:
+    name: Tiên Đế
+    realms:
+    - tien_de
+    A: 3004.75
+    H: 15030.0
+    linh-luc: 1495.0
+    epic:
+      weapon_1h:
+        attack-damage: 1502.375
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+        lifesteal: 3.0
+      weapon_2h:
+        attack-damage: 2253.562
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 25.0
+        lifesteal: 3.0
+      dagger:
+        attack-damage: 1201.9
+        dmg%: 15.0
+        critical-strike-chance: 15.0
+        critical-strike-power: 30.0
+        lifesteal: 3.0
+      bow:
+        attack-damage: 1802.85
+        dmg%: 15.0
+        critical-strike-chance: 10.0
+        critical-strike-power: 20.0
+      staff:
+        attack-damage: 1352.138
+        dmg%: 18.0
+        critical-strike-chance: 8.0
+        critical-strike-power: 20.0
+        max-mana: 149.5
+        cooldown-reduction: 5.0
+      offhand:
+        max-health: 300.6
+        defense: 420.665
+        damage-reduction: 3.0
+        block-rating: 10.0
+        parry-rating: 5.0
+      helmet:
+        max-health: 1803.6
+        defense: 420.665
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+      chestplate:
+        max-health: 3306.6
+        defense: 841.33
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 5.0
+      leggings:
+        max-health: 2404.8
+        defense: 600.95
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 3.0
+      boots:
+        max-health: 1503.0
+        defense: 360.57
+        dmg%: 3.0
+        critical-strike-chance: 1.0
+        damage-reduction: 2.0
+        movement-speed: 0.02
+        dodge-rating: 8.0
+      ring:
+        max-health: 901.8
+        defense: 60.095
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        lifesteal: 1.0
+        cooldown-reduction: 3.0
+        max-mana: 59.8
+      amulet:
+        max-health: 1202.4
+        defense: 90.142
+        dmg%: 3.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 5.0
+        max-mana: 89.7
+      bracelet:
+        max-health: 901.8
+        defense: 60.095
+        dmg%: 2.0
+        critical-strike-power: 8.0
+        cooldown-reduction: 4.0
+        max-mana: 44.85
+      gloves:
+        max-health: 901.8
+        defense: 90.142
+        dmg%: 2.0
+        critical-strike-chance: 4.0
+        critical-strike-power: 8.0
+        movement-speed: 0.01
+        dodge-rating: 7.0
+      artifact:
+        max-health: 300.6
+        dmg%: 0.0
+        max-mana: 14.95
